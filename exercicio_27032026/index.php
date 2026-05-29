@@ -9,7 +9,7 @@
 
 <div class="container">
     <div class="mb-3">
-    <h1>DOGÃO DA UP</h1>
+    <h1>LANCHONETE DA UP</h1>
     <form method="post">
         <div class="mb-3">
         NOME DO CLIENTE <input type="text" name="cliente"><br><br>
